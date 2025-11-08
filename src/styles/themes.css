@@ -1,0 +1,22 @@
+/* Light theme */
+.light {
+  background: linear-gradient(to bottom right, #e0f2fe, #f0f9ff);
+  color: #1e293b;
+}
+
+.light .glass {
+  background: rgba(255, 255, 255, 0.8);
+  color: #1e293b;
+}
+
+/* Dark theme */
+.dark {
+  background: linear-gradient(to bottom right, #0f172a, #1e293b);
+  color: #f1f5f9;
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.3);
+  color: #f1f5f9;
+}
+
